@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archived release on Zenodo."
+type: software
+title: "PRC 2026 — Merry Llama"
+authors:
+  - name: "Merry Llama"
+repository-code: "https://github.com/taeyunyoo/prc-2026-merry-llama"
+abstract: >-
+  Research software for retrospective estimation of aircraft taxi-out
+  time at ten European airports using multisource data and ensemble
+  learning. The implementation includes feature construction,
+  LightGBM and CatBoost models, and schedule-based postprocessing.
+  The EUROCONTROL PRC datasets are not included.
+keywords:
+  - taxi-out time
+  - retrospective estimation
+  - airport operations
+  - ensemble learning
+  - multisource data
